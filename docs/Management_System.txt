@@ -1,0 +1,22 @@
+--Application Layer--
+
+--**--
+
+
+
+--Domain Layer--
+
+--**--
+
+
+
+--Infrastructure Layer--
+
+--**--
+
+--Web Layer--
+Autofac.Extensions.DependencyInjection
+Serilog.AspNetCore
+Serilog.Sinks.MSSqlServer
+Serilog.Sinks.File
+--**--
